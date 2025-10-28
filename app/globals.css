@@ -1,26 +1,72 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+section{
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+.image, .formulario{
+  width: 50vw;
+  height: 100dvh;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+.image{
+  background-image: url('/erp.png');
+  background-size: cover;
+}
+
+.logo{
+  width: 200px;
+}
+
+
+.formulario{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+form{
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+input{
+  width: 300px;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+button{
+  width: 100%;
+  background-color: blue;
+  color: white;
+  padding: 10px;
+  margin-top: 20px;
+  border-radius: 6px;
+}
+
+a{
+  color: blueviolet;
+  text-align: center;
+  margin-top: 20px;
+}
+
+.logoTexto{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+
+/* Deixar o layout responsivo */
+
+@media (max-width: 768px) {
+  .image{
+    display: none;
   }
-}
-
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
 }
